@@ -154,6 +154,8 @@ export default function Portfolio() {
             SIDDU<span className="text-orange-400">.</span>
           </a>
           <p>New Feature</p>
+          <p>Second Feature</p>
+            <p>Thirst Feature Feature</p>
           <div className="hidden items-center gap-7 text-xs font-medium uppercase tracking-wider text-zinc-400 md:flex">
             <a className="nav-link transition hover:text-orange-400" href="#about">About</a>
             <a className="nav-link transition hover:text-orange-400" href="#services">Services</a>
